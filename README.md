@@ -52,4 +52,4 @@ A solar energy dashboard. My focus is making energy data easy to scan so users c
 ![Naveed's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Naveed-191&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=58A6FF&area=true&hide_border=true)
 
 <h3 align="center">🤝 Let's Connect</h3>
-<p align="center"><a href="https://github.com/Naveed-191?tab=repositories"><img alt="Explore my repositories" src="https://img.shields.io/badge/Explore_my_repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/naveed-iqbal-788292458/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://github.com/Naveed-191?tab=repositories"><img alt="Explore my repositories" src="https://img.shields.io/badge/Explore_my_repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white" /></a></p>
